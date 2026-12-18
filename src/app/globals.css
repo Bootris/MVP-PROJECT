@@ -423,7 +423,7 @@
 
 /* ------------------------------------------------------------------
    Selected work · pinned stage (Storyboard B)
-   In `pin` mode the six project panels sit on top of each other and
+   In `pin` mode the project panels sit on top of each other and
    swap with a 12 px slide; elsewhere they are a plain list.
 ------------------------------------------------------------------- */
 @media (min-width: 1024px) and (min-height: 600px) and (prefers-reduced-motion: no-preference) {

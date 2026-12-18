@@ -1,7 +1,7 @@
 import type { L } from "@/i18n/config";
 
 /**
- * The six selected-work projects and their case studies.
+ * The five selected-work projects and their case studies.
  *
  * `null` means "not provided yet" and renders as a visible placeholder
  * ([STATUS], [X], a tinted screen with a label). Fill these in; do not
@@ -51,7 +51,7 @@ export type CaseStudy = {
 
 export type Project = {
   slug: string;
-  /** Two-digit index: "01" … "06". */
+  /** Two-digit index: "01" … "05". */
   n: string;
   name: string;
   /** Name split over two lines for the case study title. */
@@ -61,6 +61,8 @@ export type Project = {
   tags: L<string[]>;
   /** Shown next to the live dot. `null` renders [STATUS]. */
   status: L | null;
+  /** Project logo under /public, shown in the work panel. */
+  logo?: { src: string; width: number; height: number };
   screen: Shot;
   phone: Shot;
   caseStudy: CaseStudy;
@@ -93,8 +95,9 @@ export const projects: Project[] = [
       sr: ["Next.js", "Laravel API", "Gamifikacija", "Bayes rang lista · i18n"],
     },
     status: { en: "app.mvpsrbije.com", sr: "app.mvpsrbije.com" },
-    screen: { src: null, label: { en: "MVP SRBIJE · projects", sr: "MVP SRBIJE · projekti" } },
-    phone: { src: null, label: { en: "phone", sr: "telefon" } },
+    logo: { src: "/logos/mvp-srbije.svg", width: 609, height: 700 },
+    screen: { src: "/screens/mvp-srbije-desktop.jpg", label: { en: "MVP SRBIJE · projects", sr: "MVP SRBIJE · projekti" } },
+    phone: { src: "/screens/mvp-srbije-phone.jpg", label: { en: "phone", sr: "telefon" } },
     caseStudy: {
       draft: true,
       spec: {
@@ -103,7 +106,7 @@ export const projects: Project[] = [
         year: null,
         domain: "app.mvpsrbije.com",
       },
-      hero: { src: null, label: { en: "MVP SRBIJE · full screen", sr: "MVP SRBIJE · ceo ekran" } },
+      hero: { src: "/screens/mvp-srbije-hero.jpg", label: { en: "MVP SRBIJE · full screen", sr: "MVP SRBIJE · ceo ekran" } },
       problem: null,
       features: null,
       architecture: null,
@@ -128,11 +131,12 @@ export const projects: Project[] = [
       sr: ["Real-time podaci", "Provera", "React 19", "PostgreSQL · Laravel"],
     },
     status: { en: "Pilot · Niš", sr: "Pilot · Niš" },
+    logo: { src: "/logos/izbori-srbija.svg", width: 44, height: 44 },
     screen: {
-      src: null,
+      src: "/screens/izbori-srbija-desktop.jpg",
       label: { en: "IZBORI SRBIJA · public results", sr: "IZBORI SRBIJA · javni rezultati" },
     },
-    phone: { src: null, label: { en: "phone", sr: "telefon" } },
+    phone: { src: "/screens/izbori-srbija-phone.jpg", label: { en: "phone", sr: "telefon" } },
     caseStudy: {
       draft: false,
       badge: { en: "Independent · Unofficial", sr: "Nezavisno · Nezvanično" },
@@ -143,7 +147,7 @@ export const projects: Project[] = [
         domain: "izborisrbija.rs",
       },
       hero: {
-        src: null,
+        src: "/screens/izbori-srbija-hero.jpg",
         label: {
           en: "IZBORI SRBIJA · public results, full screen",
           sr: "IZBORI SRBIJA · javni rezultati, ceo ekran",
@@ -189,7 +193,7 @@ export const projects: Project[] = [
             sr: "Rezultati po biračkim mestima u realnom vremenu, sa jasnom oznakom da nisu zvanični. Jedan motor za parlamentarne, lokalne i predsedničke izbore.",
           },
           shot: {
-            src: null,
+            src: "/screens/izbori-srbija-results.jpg",
             label: { en: "Public results · screenshot", sr: "Javni rezultati · snimak ekrana" },
           },
         },
@@ -329,13 +333,14 @@ export const projects: Project[] = [
       en: ["Claude classification", "Point-in-polygon", "Rule engine", "React · Inertia"],
       sr: ["AI klasifikacija (Claude)", "Geo", "Rule engine", "React · Inertia"],
     },
-    status: null,
-    screen: { src: null, label: { en: "NADLEŽAN.RS · desktop", sr: "NADLEŽAN.RS · desktop" } },
-    phone: { src: null, label: { en: "phone", sr: "telefon" } },
+    status: { en: "nadlezan.rs · Pilot · Niš", sr: "nadlezan.rs · Pilot · Niš" },
+    logo: { src: "/logos/nadlezan-wordmark.svg", width: 420, height: 96 },
+    screen: { src: "/screens/nadlezan-rs-desktop.jpg", label: { en: "NADLEŽAN.RS · desktop", sr: "NADLEŽAN.RS · desktop" } },
+    phone: { src: "/screens/nadlezan-rs-phone.jpg", label: { en: "phone", sr: "telefon" } },
     caseStudy: {
       draft: true,
       spec: { role: solo, stack: "React · Inertia · Claude API", year: null, domain: "nadlezan.rs" },
-      hero: { src: null, label: { en: "NADLEŽAN.RS · full screen", sr: "NADLEŽAN.RS · ceo ekran" } },
+      hero: { src: "/screens/nadlezan-rs-hero.jpg", label: { en: "NADLEŽAN.RS · full screen", sr: "NADLEŽAN.RS · ceo ekran" } },
       problem: null,
       features: null,
       architecture: null,
@@ -359,12 +364,13 @@ export const projects: Project[] = [
       en: ["Playwright crawlers", "Next.js 16", "Laravel 12", "Docker CI/CD"],
       sr: ["Python crawleri", "Next.js 16", "Laravel 12", "Docker CI/CD"],
     },
-    status: null,
+    status: { en: "finansiranjeprojekata.rs", sr: "finansiranjeprojekata.rs" },
+    logo: { src: "/logos/finansiranje-projekata.svg", width: 512, height: 518 },
     screen: {
-      src: null,
+      src: "/screens/finansiranje-projekata-desktop.jpg",
       label: { en: "FINANSIRANJE PROJEKATA · desktop", sr: "FINANSIRANJE PROJEKATA · desktop" },
     },
-    phone: { src: null, label: { en: "phone", sr: "telefon" } },
+    phone: { src: "/screens/finansiranje-projekata-phone.jpg", label: { en: "phone", sr: "telefon" } },
     caseStudy: {
       draft: true,
       spec: {
@@ -374,7 +380,7 @@ export const projects: Project[] = [
         domain: null,
       },
       hero: {
-        src: null,
+        src: "/screens/finansiranje-projekata-hero.jpg",
         label: {
           en: "FINANSIRANJE PROJEKATA · full screen",
           sr: "FINANSIRANJE PROJEKATA · ceo ekran",
@@ -387,41 +393,8 @@ export const projects: Project[] = [
     },
   },
   {
-    slug: "wibbly-wobbly",
-    n: "05",
-    name: "WIBBLY WOBBLY",
-    nameLines: ["WIBBLY", "WOBBLY"],
-    pitch: {
-      en: "Design your own shirt, hoodie or mug in the browser and order it in a few clicks.",
-      sr: "Napravi svoj dizajn majice, duksa ili šolje u browseru i poruči u par klikova.",
-    },
-    summary: {
-      en: "Web shop with an in-browser product builder and checkout, built on Bagisto.",
-      sr: "Veb prodavnica sa product builderom u browseru i checkoutom, na Bagisto platformi.",
-    },
-    tags: {
-      en: ["E-commerce", "Product builder", "Checkout", "Bagisto"],
-      sr: ["E-commerce", "Product builder", "Checkout", "Bagisto"],
-    },
-    status: null,
-    screen: { src: null, label: { en: "WIBBLY WOBBLY · desktop", sr: "WIBBLY WOBBLY · desktop" } },
-    phone: { src: null, label: { en: "phone", sr: "telefon" } },
-    caseStudy: {
-      draft: true,
-      spec: { role: solo, stack: "Bagisto", year: null, domain: null },
-      hero: {
-        src: null,
-        label: { en: "WIBBLY WOBBLY · full screen", sr: "WIBBLY WOBBLY · ceo ekran" },
-      },
-      problem: null,
-      features: null,
-      architecture: null,
-      outcome: genericOutcome(),
-    },
-  },
-  {
     slug: "site-core",
-    n: "06",
+    n: "05",
     name: "SITE-CORE",
     nameLines: ["SITE-CORE"],
     pitch: {
@@ -436,7 +409,7 @@ export const projects: Project[] = [
       en: ["Platform", "Multi-client", "Filament admin", "Editorial workflow"],
       sr: ["Platforma", "Više klijenata", "Filament admin", "Uloge"],
     },
-    status: null,
+    status: { en: "Powers client sites", sr: "Pokreće klijentske sajtove" },
     screen: { src: null, label: { en: "SITE-CORE · admin", sr: "SITE-CORE · admin" } },
     phone: { src: null, label: { en: "phone", sr: "telefon" } },
     caseStudy: {

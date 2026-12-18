@@ -31,9 +31,20 @@ export function WorkedWith() {
         </div>
       )}
       <span aria-hidden="true" className="hidden h-7 w-px bg-[rgb(11_11_15/0.18)] lg:block" />
-      <ul className="mono flex flex-wrap gap-x-[22px] gap-y-2.5 text-[11px] tracking-[0.1em] text-[#4a4a50] lg:flex-1 lg:gap-x-9 lg:gap-y-4 lg:text-[13px] lg:tracking-[0.12em]">
-        {site.workedWith.map((name) => (
-          <li key={name}>{name}</li>
+      <ul className="mono flex flex-wrap items-center gap-x-[22px] gap-y-3 text-[11px] tracking-[0.1em] text-[#4a4a50] lg:flex-1 lg:gap-x-9 lg:gap-y-5 lg:text-[13px] lg:tracking-[0.12em]">
+        {site.workedWith.map(({ name, logo }) => (
+          <li key={name} className="group flex items-center gap-2.5">
+            {logo && (
+              <Image
+                src={logo.src}
+                alt=""
+                width={logo.width}
+                height={logo.height}
+                className="h-6 w-auto object-contain opacity-70 grayscale transition-[filter,opacity] duration-300 group-hover:opacity-100 group-hover:grayscale-0 lg:h-8"
+              />
+            )}
+            <span>{name}</span>
+          </li>
         ))}
       </ul>
     </section>

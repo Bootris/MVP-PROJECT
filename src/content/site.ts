@@ -25,15 +25,22 @@ export const site = {
   utcOffset: "UTC+1",
   year: 2026,
 
-  /** Names in the "Worked with" strip, after the Zepter logo. */
+  /**
+   * The "Worked with" strip, after the Zepter logo: own projects only.
+   * A logo (path under /public) is shown in grayscale and turns to color on hover.
+   */
   workedWith: [
-    "MVP SRBIJE",
-    "IZBORI SRBIJA",
-    "NADLEŽAN.RS",
-    "FINANSIRANJE PROJEKATA",
-    "WIBBLY WOBBLY",
-    "SITE-CORE",
-  ],
+    { name: "MVP SRBIJE", logo: { src: "/logos/mvp-srbije.svg", width: 609, height: 700 } },
+    { name: "IZBORI SRBIJA", logo: { src: "/logos/izbori-srbija.svg", width: 44, height: 44 } },
+    { name: "NADLEŽAN.RS", logo: { src: "/logos/nadlezan-wordmark.svg", width: 420, height: 96 } },
+    {
+      name: "FINANSIRANJE PROJEKATA",
+      logo: { src: "/logos/finansiranje-projekata.svg", width: 512, height: 518 },
+    },
+    { name: "NOVA GENERACIJA", logo: { src: "/logos/nova-generacija.png", width: 323, height: 264 } },
+    { name: "FK ŽELEZNIČAR NIŠ", logo: { src: "/logos/fk-zeleznicar-nis.png", width: 180, height: 180 } },
+    { name: "SITE-CORE", logo: null },
+  ] as { name: string; logo: { src: string; width: number; height: number } | null }[],
 
   /** Count-up numbers. `value: null` shows [X]; set a number and it counts up once in view. */
   stats: [

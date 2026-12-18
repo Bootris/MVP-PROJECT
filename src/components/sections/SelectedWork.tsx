@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { ViewTransition, useRef, useState, type CSSProperties } from "react";
 import { Laptop, Screen } from "@/components/ui/Device";
@@ -27,7 +28,7 @@ function nameSize(name: string) {
  * left column with a 12 px slide and fills the orange progress hairline.
  * When the pin releases, the project index scrolls in under it.
  *
- * Mobile or reduced motion: no pin, no rotation. The same six projects
+ * Mobile or reduced motion: no pin, no rotation. The same projects
  * are a plain list, each with its own device.
  */
 export function SelectedWork() {
@@ -136,7 +137,7 @@ export function SelectedWork() {
             </div>
           </div>
 
-          {/* The shared stage device: one laptop, six screens */}
+          {/* The shared stage device: one laptop, one screen per project */}
           <div className="hidden pin:block">
             <ViewTransition
               name={pinned ? `device-${current.slug}` : undefined}
@@ -226,7 +227,7 @@ function WorkPanel({
         <span className="text-muted lg:hidden">{status}</span>
       </div>
 
-      <div className="lg:col-start-2 lg:row-span-6 lg:row-start-1 lg:self-center pin:hidden">
+      <div className="lg:col-start-2 lg:row-span-7 lg:row-start-1 lg:self-center pin:hidden">
         <ViewTransition
           name={pinned ? undefined : `device-${p.slug}`}
           share="device-morph"
@@ -248,6 +249,16 @@ function WorkPanel({
         </ViewTransition>
       </div>
 
+      {p.logo && (
+        <Image
+          src={p.logo.src}
+          alt={`${p.name} logo`}
+          width={p.logo.width}
+          height={p.logo.height}
+          style={step(0)}
+          className="mt-1.5 h-9 w-auto self-start object-contain lg:col-start-1 lg:mt-0 lg:h-11"
+        />
+      )}
       <h3
         style={{ ...step(0), "--name-size": nameSize(p.name) } as CSSProperties}
         className="disp mt-1.5 text-[24px] tracking-[-0.03em] lg:col-start-1 lg:mt-0 lg:text-(length:--name-size) lg:tracking-[-0.045em]"
