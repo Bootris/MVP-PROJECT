@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Case study, IZBORI SRBIJA, desktop</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;500;600&amp;family=Geist:wght@400;500;600&amp;family=Geist+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F4F3EF}
+a{color:#B2441F}a:hover{color:#0B0B0F}
+.mono{font-family:'Geist Mono',ui-monospace,monospace;font-size:12px;letter-spacing:.06em;text-transform:uppercase;font-variant-numeric:tabular-nums}
+.disp{font-family:Unbounded,sans-serif;letter-spacing:-.045em;line-height:.98;font-weight:500}
+.xh{padding:12px;background:linear-gradient(#0B0B0F,#0B0B0F) 0 0/14px 1px no-repeat,linear-gradient(#0B0B0F,#0B0B0F) 0 0/1px 14px no-repeat,linear-gradient(#0B0B0F,#0B0B0F) 100% 0/14px 1px no-repeat,linear-gradient(#0B0B0F,#0B0B0F) 100% 0/1px 14px no-repeat,linear-gradient(#0B0B0F,#0B0B0F) 0 100%/14px 1px no-repeat,linear-gradient(#0B0B0F,#0B0B0F) 0 100%/1px 14px no-repeat,linear-gradient(#0B0B0F,#0B0B0F) 100% 100%/14px 1px no-repeat,linear-gradient(#0B0B0F,#0B0B0F) 100% 100%/1px 14px no-repeat}
+.card{position:absolute;width:200px;height:88px;box-sizing:border-box;padding:10px;display:flex;align-items:center;justify-content:center;text-align:center;background:#FBFAF7;border:1px solid #0B0B0F;border-radius:4px;font-size:14px;line-height:18px}
+</style>
+</helmet>
+<div style="background: #F4F3EF; color: #0B0B0F; font-family: Geist, Inter, sans-serif; font-size: 17px; line-height: 1.6">
+<div style="max-width: 1440px; margin: 0 auto; padding: 0 64px; box-sizing: border-box">
+
+<header style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px; padding: 28px 0 20px; border-bottom: 1px solid rgba(11,11,15,.14)">
+<a href="Main.dc.html" class="mono" style="color: #0B0B0F; text-decoration: none; display: flex; gap: 10px; align-items: center; min-height: 44px"><span aria-hidden="true">←</span> MVP PROJECT / WORK / [02/06]</a>
+<nav aria-label="Main" style="display: flex; align-items: center; gap: 28px; font-size: 15px">
+<span class="mono" style="color: #5A5A60"><b style="color: #0B0B0F; font-weight: 500">EN</b> | SR</span>
+<a href="Main.dc.html#contact" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px; border-radius: 999px; background: #D85A30; color: #0B0B0F; text-decoration: none; font-weight: 500">Start a project →</a>
+</nav>
+</header>
+
+<section style="padding: 72px 0 64px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px; margin-bottom: 48px">
+<h1 class="disp" style="margin: 0; font-size: clamp(56px, 8.4vw, 128px)">IZBORI<br>SRBIJA</h1>
+<div style="max-width: 420px; display: flex; flex-direction: column; gap: 16px">
+<span class="mono" style="align-self: flex-start; padding: 6px 10px; border: 1px solid #0B0B0F; border-radius: 4px; font-size: 11px">Independent · Unofficial</span>
+<p style="margin: 0; font-size: 20px; line-height: 1.45">Live, verifiable election results, polling station by polling station.</p>
+</div>
+</div>
+<div class="xh">
+<div style="background: #0B0B0F; border-radius: 18px 18px 6px 6px; padding: 16px 16px 26px; box-shadow: 0 70px 120px -60px rgba(11,11,15,.55)">
+<div data-picture-slot="contain" style="width: 100%; aspect-ratio: 16 / 9; background: #E4E2DC; border-radius: 4px; display: flex; align-items: center; justify-content: center; font: 12px 'Geist Mono', monospace; color: #5A5A60">IZBORI SRBIJA · public results, full screen</div>
+</div>
+<div style="height: 18px; margin: 0 -3%; background: #CFCDC7; border-radius: 0 0 18px 18px; border-top: 1px solid #B9B7B1"></div>
+</div>
+<p class="mono" style="margin: 16px 0 0; font-size: 10px; color: #5A5A60">FIG.01 · shared element: the home card's laptop expands into this hero</p>
+</section>
+
+<section aria-label="Spec sheet" class="mono" style="display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 24px; padding: 28px 0; border-top: 1px solid #0B0B0F; border-bottom: 1px solid rgba(11,11,15,.14)">
+<div><div style="color: #5A5A60; font-size: 10px; margin-bottom: 8px">Role</div><div style="font-size: 14px">Solo</div></div>
+<div><div style="color: #5A5A60; font-size: 10px; margin-bottom: 8px">Stack</div><div style="font-size: 14px">Laravel · Filament · React 19 · PostgreSQL</div></div>
+<div><div style="color: #5A5A60; font-size: 10px; margin-bottom: 8px">Status</div><div style="font-size: 14px; display: flex; align-items: center; gap: 8px"><i style="width: 7px; height: 7px; border-radius: 50%; background: #D85A30"></i>Pilot · Niš</div></div>
+<div><div style="color: #5A5A60; font-size: 10px; margin-bottom: 8px">Year</div><div style="font-size: 14px">2026</div></div>
+<div><div style="color: #5A5A60; font-size: 10px; margin-bottom: 8px">Domain</div><div style="font-size: 14px">izborisrbija.rs</div></div>
+</section>
+
+<section aria-label="Problem" style="display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 24px; padding: 120px 0">
+<p class="mono" style="grid-column: span 3; margin: 0; color: #5A5A60">[01] Problem</p>
+<div style="grid-column: span 8">
+<p class="disp" style="margin: 0 0 32px; font-size: 40px; line-height: 1.12; letter-spacing: -.035em">On election night, people see totals. They don't see their own polling station.</p>
+<p style="margin: 0; font-size: 19px; color: #2A2A30; max-width: 720px">Results arrive slowly and in aggregate, so a citizen or an observer can't check what was counted where they voted. IZBORI SRBIJA publishes every polling station as it reports, each number backed by the record it came from.</p>
+</div>
+</section>
+
+<section aria-label="What I built" style="padding: 0 0 120px">
+<div style="display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 48px; gap: 24px; flex-wrap: wrap">
+<h2 class="disp" style="margin: 0; font-size: 64px">What I built</h2>
+<p class="mono" style="margin: 0; color: #5A5A60">[02] 3 key features</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px">
+<article style="display: flex; flex-direction: column; gap: 20px">
+<div class="xh"><div data-picture-slot="contain" style="width: 100%; aspect-ratio: 4 / 3; background: #E4E2DC; display: flex; align-items: center; justify-content: center; font: 11px 'Geist Mono', monospace; color: #5A5A60">Observer entry · screenshot</div></div>
+<span class="mono" style="color: #B2441F">F.01</span>
+<h3 class="disp" style="margin: 0; font-size: 24px; letter-spacing: -.03em">Polling-station observer app</h3>
+<p style="margin: 0; color: #2A2A30">Each observer has an account for one station: turnout snapshots, votes per list, a photo of the official record and problem reports.</p>
+</article>
+<article style="display: flex; flex-direction: column; gap: 20px">
+<div class="xh"><div data-picture-slot="contain" style="width: 100%; aspect-ratio: 4 / 3; background: #E4E2DC; display: flex; align-items: center; justify-content: center; font: 11px 'Geist Mono', monospace; color: #5A5A60">Verification · screenshot</div></div>
+<span class="mono" style="color: #B2441F">F.02</span>
+<h3 class="disp" style="margin: 0; font-size: 24px; letter-spacing: -.03em">Verification workflow</h3>
+<p style="margin: 0; color: #2A2A30">An observer can write only to their own station and read the rest. Numbers are checked against the record photo before they go public.</p>
+</article>
+<article style="display: flex; flex-direction: column; gap: 20px">
+<div class="xh"><div data-picture-slot="contain" style="width: 100%; aspect-ratio: 4 / 3; background: #E4E2DC; display: flex; align-items: center; justify-content: center; font: 11px 'Geist Mono', monospace; color: #5A5A60">Public results · screenshot</div></div>
+<span class="mono" style="color: #B2441F">F.03</span>
+<h3 class="disp" style="margin: 0; font-size: 24px; letter-spacing: -.03em">Live public results</h3>
+<p style="margin: 0; color: #2A2A30">Results by station, updating in real time, with a clear unofficial label. One engine for parliamentary, local and presidential elections.</p>
+</article>
+</div>
+</section>
+
+<section aria-label="Architecture" style="padding: 96px 0 120px; border-top: 1px solid rgba(11,11,15,.14)">
+<div style="display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 56px; gap: 24px; flex-wrap: wrap">
+<h2 class="disp" style="margin: 0; font-size: 64px">Architecture</h2>
+<p class="mono" style="margin: 0; color: #5A5A60">[03] Data flow</p>
+</div>
+<div style="overflow-x: auto">
+<div style="position: relative; width: 1312px; height: 380px">
+<svg role="img" aria-label="From Observer app to Laravel API" width="77" height="8" viewBox="0 0 77 8" preserveAspectRatio="none" style="position: absolute; left: 200px; top: 136px; width: 77px; height: 8px; overflow: visible; fill: none; stroke: #0B0B0F; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><defs><marker id="dc-arrow-head-filled-1" orient="auto" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0 L4 2 L0 4 Z" fill="#0B0B0F" stroke="none" style="stroke: none; fill: #0B0B0F; fill: context-stroke"/></marker></defs><path d="M 0 4 L 73 4" marker-end="url(#dc-arrow-head-filled-1)"></path></svg>
+<svg role="img" aria-label="From Laravel API to Verification" width="77" height="8" viewBox="0 0 77 8" preserveAspectRatio="none" style="position: absolute; left: 478px; top: 136px; width: 77px; height: 8px; overflow: visible; fill: none; stroke: #0B0B0F; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><defs><marker id="dc-arrow-head-filled-2" orient="auto" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0 L4 2 L0 4 Z" fill="#0B0B0F" stroke="none" style="stroke: none; fill: #0B0B0F; fill: context-stroke"/></marker></defs><path d="M 0 4 L 73 4" marker-end="url(#dc-arrow-head-filled-2)"></path></svg>
+<svg role="img" aria-label="From Verification to PostgreSQL, once verified" width="77" height="8" viewBox="0 0 77 8" preserveAspectRatio="none" style="position: absolute; left: 756px; top: 136px; width: 77px; height: 8px; overflow: visible; fill: none; stroke: #0B0B0F; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><defs><marker id="dc-arrow-head-filled-3" orient="auto" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0 L4 2 L0 4 Z" fill="#0B0B0F" stroke="none" style="stroke: none; fill: #0B0B0F; fill: context-stroke"/></marker></defs><path d="M 0 4 L 73 4" marker-end="url(#dc-arrow-head-filled-3)"></path></svg>
+<svg role="img" aria-label="From PostgreSQL to Public results site" width="77" height="8" viewBox="0 0 77 8" preserveAspectRatio="none" style="position: absolute; left: 1034px; top: 136px; width: 77px; height: 8px; overflow: visible; fill: none; stroke: #D85A30; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><defs><marker id="dc-arrow-head-filled-4" orient="auto" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0 L4 2 L0 4 Z" fill="#D85A30" stroke="none" style="stroke: none; fill: #D85A30; fill: context-stroke"/></marker></defs><path d="M 0 4 L 73 4" marker-end="url(#dc-arrow-head-filled-4)"></path></svg>
+<svg role="img" aria-label="From Filament admin up to Laravel API" width="8" height="91" viewBox="0 0 8 91" preserveAspectRatio="none" style="position: absolute; left: 374px; top: 185px; width: 8px; height: 91px; overflow: visible; fill: none; stroke: #0B0B0F; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><defs><marker id="dc-arrow-head-filled-5" orient="auto" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0 L4 2 L0 4 Z" fill="#0B0B0F" stroke="none" style="stroke: none; fill: #0B0B0F; fill: context-stroke"/></marker></defs><path d="M 4 91 L 4 4" marker-end="url(#dc-arrow-head-filled-5)"></path></svg>
+<svg role="img" aria-label="From Cloudflare up to Public results site" width="8" height="91" viewBox="0 0 8 91" preserveAspectRatio="none" style="position: absolute; left: 1208px; top: 185px; width: 8px; height: 91px; overflow: visible; fill: none; stroke: #0B0B0F; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><defs><marker id="dc-arrow-head-filled-6" orient="auto" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0 L4 2 L0 4 Z" fill="#0B0B0F" stroke="none" style="stroke: none; fill: #0B0B0F; fill: context-stroke"/></marker></defs><path d="M 4 91 L 4 4" marker-end="url(#dc-arrow-head-filled-6)"></path></svg>
+<div class="card" style="left: 0px; top: 96px"><span><b>Observer app</b><br>one station per account</span></div>
+<div class="card" style="left: 278px; top: 96px"><span><b>Laravel API</b><br>auth, station scope</span></div>
+<div class="card" style="left: 556px; top: 96px"><span><b>Verification</b><br>izbori-queue worker</span></div>
+<div class="card" style="left: 834px; top: 96px"><span><b>PostgreSQL</b><br>stations, lists, records</span></div>
+<div class="card" style="left: 1112px; top: 96px; border-color: #D85A30"><span><b>Public results</b><br>React 19, live</span></div>
+<div class="card" style="left: 278px; top: 276px"><span><b>Filament admin</b><br>/admin/elections</span></div>
+<div class="card" style="left: 695px; top: 276px; border-style: dashed"><span><b>GitHub Actions</b><br>push to main, auto deploy</span></div>
+<div class="card" style="left: 1112px; top: 276px"><span><b>Cloudflare</b><br>edge in front of the site</span></div>
+<div class="mono" style="position: absolute; left: 0px; top: 24px; font-size: 11px; color: #5A5A60">DIAG.03 · IZBORI SRBIJA · DATA FLOW</div>
+<div style="position: absolute; left: 211px; top: 112px; width: 56px; text-align: center; font: 13px/16px 'Geist Mono', monospace; color: #5A5A60">entry</div>
+<div style="position: absolute; left: 1045px; top: 112px; width: 56px; text-align: center; font: 13px/16px 'Geist Mono', monospace; color: #5A5A60">read</div>
+</div>
+</div>
+</section>
+
+<section aria-label="Outcome" style="padding: 96px 0; border-top: 1px solid #0B0B0F">
+<p class="mono" style="margin: 0 0 48px; color: #5A5A60">[04] Outcome</p>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px">
+<div><div class="disp" style="font-size: 96px">[X]</div><div class="mono" style="margin-top: 12px; color: #5A5A60">Polling stations covered</div></div>
+<div><div class="disp" style="font-size: 96px">[X]</div><div class="mono" style="margin-top: 12px; color: #5A5A60">Observers onboarded</div></div>
+<div><div class="disp" style="font-size: 96px">[X]</div><div class="mono" style="margin-top: 12px; color: #5A5A60">Records verified</div></div>
+</div>
+</section>
+
+<a href="Main.dc.html" style="display: block; padding: 96px 0 120px; border-top: 1px solid rgba(11,11,15,.14); color: #0B0B0F; text-decoration: none">
+<span class="mono" style="display: block; color: #5A5A60; margin-bottom: 32px">Next project · [03/06] · scroll to continue</span>
+<span class="disp" style="display: block; font-size: clamp(56px, 8.4vw, 128px)">NADLEŽAN.RS <span style="color: #D85A30">→</span></span>
+</a>
+
+<footer class="mono" style="display: flex; flex-wrap: wrap; gap: 16px 40px; padding: 32px 0 40px; border-top: 1px solid rgba(11,11,15,.14); font-size: 11px; color: #5A5A60">
+<span style="color: #0B0B0F; font-weight: 500; letter-spacing: .14em">MVP PROJECT</span><span>© 2026</span><span>Niš, Serbia</span><span><b style="color: #0B0B0F; font-weight: 500">EN</b> | SR</span>
+</footer>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":4240}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

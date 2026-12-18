@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Motion storyboard</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500&amp;family=Geist:wght@400;500&amp;family=Geist+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+.mono{font-family:'Geist Mono',ui-monospace,monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;font-variant-numeric:tabular-nums}
+.disp{font-family:Unbounded,sans-serif;letter-spacing:-.04em;font-weight:500;line-height:1}
+.fr{position:relative;height:194px;background:#FBFAF7;border:1px solid rgba(11,11,15,.2);border-radius:4px;overflow:hidden}
+.bar{position:absolute;height:12px;background:#0B0B0F;border-radius:1px}
+.ghost{position:absolute;background:rgba(11,11,15,.08);border-radius:1px}
+.lap{position:absolute;background:#0B0B0F;border-radius:6px 6px 2px 2px;padding:5px 5px 8px;box-sizing:border-box}
+.scr{width:100%;height:100%;background:#E4E2DC;border-radius:1px;display:flex;align-items:center;justify-content:center;font:9px 'Geist Mono',monospace;color:#5A5A60}
+.acc{position:absolute;background:#D85A30}
+.cap{margin:12px 0 0;font-size:14px;line-height:1.45;color:#2A2A30}
+</style>
+</helmet>
+<div style="width: 1440px; height: 2260px; box-sizing: border-box; padding: 72px 64px; background: #F4F3EF; color: #0B0B0F; font-family: Geist, Inter, sans-serif; display: flex; flex-direction: column; gap: 64px">
+
+<div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 32px; border-bottom: 1px solid #0B0B0F; padding-bottom: 28px">
+<div>
+<p class="mono" style="margin: 0 0 16px; color: #5A5A60">MOTION · ONE CONTINUOUS CAMERA MOVE</p>
+<h1 class="disp" style="margin: 0; font-size: 64px">Motion storyboard</h1>
+</div>
+<div class="mono" style="display: grid; grid-template-columns: auto auto; gap: 8px 24px; color: #5A5A60; font-size: 10px">
+<span>SCROLL</span><span style="color: #0B0B0F">Lenis · lerp .09 · no scroll-jacking</span>
+<span>EASE</span><span style="color: #0B0B0F">expo.out cubic-bezier(.16,1,.3,1)</span>
+<span>PIN</span><span style="color: #0B0B0F">GSAP ScrollTrigger · scrub 1</span>
+<span>3D</span><span style="color: #0B0B0F">lazy R3F · poster on low-end</span>
+</div>
+</div>
+
+<section style="display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; align-items: baseline; gap: 20px"><span class="mono" style="color: #B2441F">A</span><h2 class="disp" style="margin: 0; font-size: 28px">Hero · load + exit</h2><span class="mono" style="color: #5A5A60">time-based on load, then scroll-driven exit</span></div>
+<div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px">
+<div><div class="fr"><div class="bar" style="left: 20px; top: 40px; width: 120px"></div><div class="ghost" style="left: 20px; top: 60px; width: 200px; height: 12px"></div><div class="ghost" style="left: 20px; top: 80px; width: 150px; height: 12px"></div><div class="ghost" style="left: 20px; top: 100px; width: 90px; height: 12px"></div><span class="mono" style="position: absolute; left: 20px; top: 16px; font-size: 8px; color: #5A5A60">[00] FORWARD…</span></div><p class="mono" style="margin: 12px 0 0">0.00s · 0%</p><p class="cap">Line 1 rises through its mask, 105% → 0. Grid lines draw top to bottom.</p></div>
+<div><div class="fr"><div class="bar" style="left: 20px; top: 40px; width: 120px"></div><div class="bar" style="left: 20px; top: 60px; width: 200px"></div><div class="bar" style="left: 20px; top: 80px; width: 150px"></div><div class="ghost" style="left: 20px; top: 100px; width: 90px; height: 12px"></div><div class="lap" style="left: 170px; top: 120px; width: 120px; height: 72px; opacity: .4"><div class="scr"></div></div></div><p class="mono" style="margin: 12px 0 0">0.40s · 30%</p><p class="cap">Lines stagger 80 ms. Device fades in from y +40, blur 8 → 0.</p></div>
+<div><div class="fr"><div class="bar" style="left: 20px; top: 40px; width: 120px"></div><div class="bar" style="left: 20px; top: 60px; width: 200px"></div><div class="bar" style="left: 20px; top: 80px; width: 150px"></div><div class="bar" style="left: 20px; top: 100px; width: 90px"></div><div class="acc" style="left: 72px; top: 108px; width: 38px; height: 4px; background: #F58B66"></div><div class="lap" style="left: 160px; top: 116px; width: 130px; height: 78px; transform: perspective(400px) rotateY(-12deg)"><div class="scr">MVP</div></div><span class="mono" style="position: absolute; left: 20px; top: 150px; font-size: 8px; display: flex; align-items: center; gap: 5px"><i style="width: 5px; height: 5px; border-radius: 50%; background: #D85A30"></i>AVAILABLE</span></div><p class="mono" style="margin: 12px 0 0">1.20s · 60%</p><p class="cap">Highlight sweeps under "ship." Status chip types in. Device follows cursor, ±8° max.</p></div>
+<div><div class="fr"><div style="position: absolute; inset: 8px 14px 60px; border: 1px solid rgba(11,11,15,.15); background: #EDEBE6; transform: scale(.94); opacity: .6"></div><div style="position: absolute; left: 0; right: 0; bottom: 0; height: 90px; background: #F4F3EF; border-top: 1px solid #0B0B0F; box-shadow: 0 -20px 30px -20px rgba(11,11,15,.3)"><span class="mono" style="position: absolute; left: 20px; top: 14px; font-size: 8px">[01] WORKED WITH</span></div></div><p class="mono" style="margin: 12px 0 0">Scroll · 100%</p><p class="cap">Next section slides up over the hero; hero scales to .94 and dims to 60%.</p></div>
+</div>
+</section>
+
+<section style="display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; align-items: baseline; gap: 20px"><span class="mono" style="color: #B2441F">B</span><h2 class="disp" style="margin: 0; font-size: 28px">Selected work · pinned</h2><span class="mono" style="color: #5A5A60">pin length 600vh · 6 projects · scrub</span></div>
+<div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px">
+<div><div class="fr"><span class="mono" style="position: absolute; left: 16px; top: 18px; font-size: 8px; color: #B2441F">[01/06]</span><span class="disp" style="position: absolute; left: 16px; top: 36px; font-size: 12px">MVP<br>SRBIJE</span><div class="ghost" style="left: 16px; top: 76px; width: 90px; height: 6px"></div><div class="ghost" style="left: 16px; top: 88px; width: 70px; height: 6px"></div><div class="lap" style="left: 130px; top: 50px; width: 160px; height: 100px; transform: perspective(500px) rotateY(-18deg)"><div class="scr">01 MVP</div></div><div class="acc" style="left: 16px; bottom: 16px; width: 12%; height: 2px"></div></div><p class="mono" style="margin: 12px 0 0">0% · pin starts</p><p class="cap">Laptop at rotateY −18°. Left column shows project 01. Progress hairline at 1/6.</p></div>
+<div><div class="fr"><span class="mono" style="position: absolute; left: 16px; top: 18px; font-size: 8px; color: #B2441F">[02/06]</span><span class="disp" style="position: absolute; left: 16px; top: 36px; font-size: 12px">IZBORI<br>SRBIJA</span><div class="ghost" style="left: 16px; top: 76px; width: 90px; height: 6px"></div><div class="lap" style="left: 130px; top: 50px; width: 160px; height: 100px; transform: perspective(500px) rotateY(-6deg)"><div class="scr" style="background: linear-gradient(90deg, #E4E2DC 50%, #D9D6CF 50%)">01 → 02</div></div><div class="acc" style="left: 16px; bottom: 16px; width: 33%; height: 2px"></div></div><p class="mono" style="margin: 12px 0 0">30%</p><p class="cap">Screen cross-fades 01 → 02 over 8% of scroll. Title, index and tags swap with a 12 px mask slide.</p></div>
+<div><div class="fr"><span class="mono" style="position: absolute; left: 16px; top: 18px; font-size: 8px; color: #B2441F">[04/06]</span><span class="disp" style="position: absolute; left: 16px; top: 36px; font-size: 12px">FINANSIRANJE<br>PROJEKATA</span><div class="ghost" style="left: 16px; top: 76px; width: 90px; height: 6px"></div><div class="lap" style="left: 130px; top: 50px; width: 160px; height: 100px; transform: perspective(500px) rotateY(6deg)"><div class="scr">04 FINANSIRANJE</div></div><div class="acc" style="left: 16px; bottom: 16px; width: 66%; height: 2px"></div></div><p class="mono" style="margin: 12px 0 0">60%</p><p class="cap">Rotation passes 0° and turns the other way. Soft key light moves with it.</p></div>
+<div><div class="fr"><span class="mono" style="position: absolute; left: 16px; top: 18px; font-size: 8px; color: #B2441F">[06/06]</span><span class="disp" style="position: absolute; left: 16px; top: 36px; font-size: 12px">SITE-CORE</span><div class="ghost" style="left: 16px; top: 64px; width: 90px; height: 6px"></div><div class="lap" style="left: 130px; top: 50px; width: 160px; height: 100px; transform: perspective(500px) rotateY(18deg)"><div class="scr">06 SITE-CORE</div></div><div class="acc" style="left: 16px; bottom: 16px; width: calc(100% - 32px); height: 2px"></div></div><p class="mono" style="margin: 12px 0 0">100% · pin releases</p><p class="cap">Laptop at +18°. Pin ends, the project index list scrolls in under it.</p></div>
+</div>
+</section>
+
+<section style="display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; align-items: baseline; gap: 20px"><span class="mono" style="color: #B2441F">C</span><h2 class="disp" style="margin: 0; font-size: 28px">Community projects · horizontal rail</h2><span class="mono" style="color: #5A5A60">vertical scroll drives x · pin 200vh</span></div>
+<div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px">
+<div><div class="fr"><div style="position: absolute; top: 40px; left: 16px; display: flex; gap: 8px"><div style="width: 110px; height: 110px; background: #fff; border: 1px solid rgba(11,11,15,.2)"></div><div style="width: 110px; height: 110px; background: #fff; border: 1px solid rgba(11,11,15,.2)"></div><div style="width: 90px; height: 110px; border: 1px solid #0B0B0F"></div></div><div class="acc" style="left: 16px; bottom: 16px; width: 15%; height: 2px; background: #0B0B0F"></div></div><p class="mono" style="margin: 12px 0 0">0% · x 0</p><p class="cap">Nova Generacija enters first. Cards rest with slight skew 0°.</p></div>
+<div><div class="fr"><div style="position: absolute; top: 40px; left: -60px; display: flex; gap: 8px"><div style="width: 110px; height: 110px; background: #fff; border: 1px solid rgba(11,11,15,.2)"></div><div style="width: 110px; height: 110px; background: #fff; border: 1px solid rgba(11,11,15,.2); transform: skewX(-2deg)"></div><div style="width: 90px; height: 110px; border: 1px solid #0B0B0F; transform: skewX(-2deg)"></div></div><div class="acc" style="left: 16px; bottom: 16px; width: 35%; height: 2px; background: #0B0B0F"></div></div><p class="mono" style="margin: 12px 0 0">30%</p><p class="cap">Velocity adds up to −2° skew, eased back to 0 when scroll stops.</p></div>
+<div><div class="fr"><div style="position: absolute; top: 40px; left: -150px; display: flex; gap: 8px"><div style="width: 110px; height: 110px; background: #fff; border: 1px solid rgba(11,11,15,.2)"></div><div style="width: 110px; height: 110px; background: #fff; border: 1px solid rgba(11,11,15,.2)"></div><div style="width: 90px; height: 110px; border: 1px solid #0B0B0F"></div></div><div class="acc" style="left: 16px; bottom: 16px; width: 65%; height: 2px; background: #0B0B0F"></div></div><p class="mono" style="margin: 12px 0 0">60%</p><p class="cap">FK Železničar centered. Logo goes from grayscale to color while centered.</p></div>
+<div><div class="fr"><div style="position: absolute; top: 40px; left: -200px; display: flex; gap: 8px"><div style="width: 110px; height: 110px; background: #fff; border: 1px solid rgba(11,11,15,.2)"></div><div style="width: 110px; height: 110px; background: #fff; border: 1px solid rgba(11,11,15,.2)"></div><div style="width: 90px; height: 110px; border: 1px solid #0B0B0F"><span class="disp" style="display: block; padding: 10px; font-size: 10px">Tereni Medijane</span></div></div><div class="acc" style="left: 16px; bottom: 16px; width: calc(100% - 32px); height: 2px; background: #0B0B0F"></div></div><p class="mono" style="margin: 12px 0 0">100% · releases</p><p class="cap">Tereni Medijane text card lands at the right edge; pin releases into What I do.</p></div>
+</div>
+</section>
+
+<section style="display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; align-items: baseline; gap: 20px"><span class="mono" style="color: #B2441F">D</span><h2 class="disp" style="margin: 0; font-size: 28px">Page transition · home → case study</h2><span class="mono" style="color: #5A5A60">shared element · View Transitions API, FLIP fallback · 900 ms</span></div>
+<div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px">
+<div><div class="fr"><div class="lap" style="left: 130px; top: 50px; width: 160px; height: 100px"><div class="scr">02 IZBORI</div></div><span class="mono" style="position: absolute; left: 190px; top: 80px; width: 40px; height: 40px; border-radius: 50%; background: #0B0B0F; color: #F4F3EF; font-size: 7px; display: flex; align-items: center; justify-content: center">VIEW →</span><div class="ghost" style="left: 16px; top: 50px; width: 90px; height: 10px"></div><div class="ghost" style="left: 16px; top: 70px; width: 70px; height: 6px"></div></div><p class="mono" style="margin: 12px 0 0">0 ms · click</p><p class="cap">Cursor is a 84 px disc reading VIEW →. Click locks scroll for the transition only.</p></div>
+<div><div class="fr"><div class="lap" style="left: 50px; top: 24px; width: 220px; height: 140px"><div class="scr">02 IZBORI</div></div><div class="ghost" style="left: 16px; top: 50px; width: 30px; height: 10px; opacity: .3"></div></div><p class="mono" style="margin: 12px 0 0">300 ms · 30%</p><p class="cap">The laptop scales toward the case-study hero rect; everything else fades to 0.</p></div>
+<div><div class="fr"><span class="disp" style="position: absolute; left: 16px; top: 14px; font-size: 16px">IZBORI SRBIJA</span><div class="lap" style="left: 16px; top: 44px; width: calc(100% - 32px); height: 140px"><div class="scr">HERO</div></div></div><p class="mono" style="margin: 12px 0 0">600 ms · 60%</p><p class="cap">Device lands as the full-width hero. Title rises through its mask above it.</p></div>
+<div><div class="fr"><span class="disp" style="position: absolute; left: 16px; top: 14px; font-size: 16px">IZBORI SRBIJA</span><div class="lap" style="left: 16px; top: 44px; width: calc(100% - 32px); height: 96px"><div class="scr">HERO</div></div><div style="position: absolute; left: 16px; right: 16px; top: 156px; border-top: 1px solid #0B0B0F; display: flex; gap: 14px; padding-top: 8px"><span class="mono" style="font-size: 7px">ROLE: SOLO</span><span class="mono" style="font-size: 7px">STATUS: PILOT</span><span class="mono" style="font-size: 7px">YEAR: 2026</span></div></div><p class="mono" style="margin: 12px 0 0">900 ms · 100%</p><p class="cap">Spec sheet types in, 18 ms per character. Scroll unlocks.</p></div>
+</div>
+</section>
+
+<section style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; border-top: 1px solid #0B0B0F; padding-top: 32px">
+<div><p class="mono" style="margin: 0 0 10px; color: #B2441F">prefers-reduced-motion</p><p style="margin: 0; font-size: 15px; line-height: 1.5; color: #2A2A30">Every move above becomes a 200 ms opacity fade. No pinning, no 3D rotation, no marquee, no count-up: numbers show final values.</p></div>
+<div><p class="mono" style="margin: 0 0 10px; color: #B2441F">Performance budget</p><p style="margin: 0; font-size: 15px; line-height: 1.5; color: #2A2A30">60 fps target. 3D loads after first paint and only when the section is near. Phones with low memory or 2 or fewer cores get poster images.</p></div>
+<div><p class="mono" style="margin: 0 0 10px; color: #B2441F">Micro-interactions</p><p style="margin: 0; font-size: 15px; line-height: 1.5; color: #2A2A30">Magnetic buttons pull up to 10 px toward the cursor. Numbers count up once in view. Mono labels type in. Hairlines draw left to right.</p></div>
+</section>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":2260}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

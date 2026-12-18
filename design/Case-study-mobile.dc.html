@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="sr-Latn">
+<head>
+<meta charset="utf-8">
+<title>Studija slučaja, IZBORI SRBIJA, mobilni</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;500;600&amp;family=Geist:wght@400;500;600&amp;family=Geist+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F4F3EF}
+a{color:#B2441F}a:hover{color:#0B0B0F}
+.mono{font-family:'Geist Mono',ui-monospace,monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;font-variant-numeric:tabular-nums}
+.disp{font-family:Unbounded,sans-serif;letter-spacing:-.045em;line-height:1;font-weight:500}
+.box{border:1px solid #0B0B0F;border-radius:4px;background:#FBFAF7;padding:14px 16px;font-size:15px;line-height:1.4}
+</style>
+</helmet>
+<div style="width: 390px; box-sizing: border-box; padding: 0 24px; background: #F4F3EF; color: #0B0B0F; font-family: Geist, Inter, sans-serif; font-size: 16px; line-height: 1.55">
+
+<header style="display: flex; align-items: center; justify-content: space-between; padding: 14px 0; border-bottom: 1px solid rgba(11,11,15,.14)">
+<a href="Home-mobile.dc.html" class="mono" style="color: #0B0B0F; text-decoration: none; min-height: 44px; display: flex; align-items: center; gap: 8px"><span aria-hidden="true">←</span> Radovi / [02/06]</a>
+<span class="mono" style="color: #5A5A60">EN | <b style="color: #0B0B0F; font-weight: 500">SR</b></span>
+</header>
+
+<section style="padding: 36px 0 40px">
+<span class="mono" style="display: inline-block; padding: 5px 9px; border: 1px solid #0B0B0F; border-radius: 4px; font-size: 10px">Nezavisno · Nezvanično</span>
+<h1 class="disp" style="margin: 20px 0 18px; font-size: 48px">IZBORI<br>SRBIJA</h1>
+<p style="margin: 0 0 28px; font-size: 18px">Rezultati izbora uživo, biračko mesto po biračko mesto, uz proveru.</p>
+<div style="position: relative; padding: 0 20px 20px 0">
+<div style="background: #0B0B0F; border-radius: 12px 12px 4px 4px; padding: 8px 8px 14px; box-shadow: 0 30px 60px -30px rgba(11,11,15,.45)">
+<div data-picture-slot="contain" style="width: 100%; aspect-ratio: 16 / 10; background: #E4E2DC; border-radius: 3px; display: flex; align-items: center; justify-content: center; font: 10px 'Geist Mono', monospace; color: #5A5A60">Javni rezultati · ekran</div>
+</div>
+<div style="height: 10px; margin: 0 -6%; background: #CFCDC7; border-radius: 0 0 10px 10px"></div>
+<div style="position: absolute; right: 0; bottom: 0; width: 28%; background: #0B0B0F; border-radius: 18px; padding: 5px">
+<div data-picture-slot="contain" style="width: 100%; aspect-ratio: 9 / 19.5; background: #E4E2DC; border-radius: 14px"></div>
+</div>
+</div>
+</section>
+
+<section aria-label="Specifikacija" class="mono" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 16px; padding: 22px 0; border-top: 1px solid #0B0B0F; border-bottom: 1px solid rgba(11,11,15,.14)">
+<div><div style="color: #5A5A60; font-size: 10px; margin-bottom: 6px">Uloga</div><div style="font-size: 13px">Solo</div></div>
+<div><div style="color: #5A5A60; font-size: 10px; margin-bottom: 6px">Status</div><div style="font-size: 13px; display: flex; align-items: center; gap: 6px"><i style="width: 7px; height: 7px; border-radius: 50%; background: #D85A30"></i>Pilot · Niš</div></div>
+<div><div style="color: #5A5A60; font-size: 10px; margin-bottom: 6px">Godina</div><div style="font-size: 13px">2026</div></div>
+<div><div style="color: #5A5A60; font-size: 10px; margin-bottom: 6px">Domen</div><div style="font-size: 13px">izborisrbija.rs</div></div>
+<div style="grid-column: span 2"><div style="color: #5A5A60; font-size: 10px; margin-bottom: 6px">Stack</div><div style="font-size: 13px">Laravel · Filament · React 19 · PostgreSQL</div></div>
+</section>
+
+<section aria-label="Problem" style="padding: 56px 0">
+<p class="mono" style="margin: 0 0 20px; color: #5A5A60">[01] Problem</p>
+<p class="disp" style="margin: 0 0 20px; font-size: 26px; line-height: 1.15; letter-spacing: -.035em">U izbornoj noći ljudi vide zbir. Ne vide svoje biračko mesto.</p>
+<p style="margin: 0; color: #2A2A30">Rezultati stižu sporo i zbirno, pa građanin ili kontrolor ne može da proveri šta je izbrojano tamo gde je glasao. IZBORI SRBIJA objavljuje svako biračko mesto čim se javi, a svaki broj ima zapisnik iza sebe.</p>
+</section>
+
+<section aria-label="Šta sam napravio" style="padding: 0 0 56px">
+<p class="mono" style="margin: 0 0 14px; color: #5A5A60">[02] 3 ključne funkcije</p>
+<h2 class="disp" style="margin: 0 0 28px; font-size: 32px">Šta sam napravio</h2>
+<div style="display: flex; flex-direction: column; gap: 36px">
+<article style="display: flex; flex-direction: column; gap: 12px">
+<div data-picture-slot="contain" style="width: 100%; aspect-ratio: 4 / 3; background: #E4E2DC; display: flex; align-items: center; justify-content: center; font: 10px 'Geist Mono', monospace; color: #5A5A60">Unos kontrolora · snimak ekrana</div>
+<span class="mono" style="color: #B2441F">F.01</span>
+<h3 class="disp" style="margin: 0; font-size: 20px; letter-spacing: -.03em">Aplikacija za kontrolore</h3>
+<p style="margin: 0; color: #2A2A30">Svaki kontrolor ima nalog za jedno biračko mesto: izlaznost u presecima, glasovi po listama, slika zapisnika i prijava problema.</p>
+</article>
+<article style="display: flex; flex-direction: column; gap: 12px">
+<div data-picture-slot="contain" style="width: 100%; aspect-ratio: 4 / 3; background: #E4E2DC; display: flex; align-items: center; justify-content: center; font: 10px 'Geist Mono', monospace; color: #5A5A60">Provera · snimak ekrana</div>
+<span class="mono" style="color: #B2441F">F.02</span>
+<h3 class="disp" style="margin: 0; font-size: 20px; letter-spacing: -.03em">Tok provere</h3>
+<p style="margin: 0; color: #2A2A30">Kontrolor upisuje samo na svom biračkom mestu, ostala može da vidi. Brojevi se proveravaju prema slici zapisnika pre objave.</p>
+</article>
+<article style="display: flex; flex-direction: column; gap: 12px">
+<div data-picture-slot="contain" style="width: 100%; aspect-ratio: 4 / 3; background: #E4E2DC; display: flex; align-items: center; justify-content: center; font: 10px 'Geist Mono', monospace; color: #5A5A60">Javni rezultati · snimak ekrana</div>
+<span class="mono" style="color: #B2441F">F.03</span>
+<h3 class="disp" style="margin: 0; font-size: 20px; letter-spacing: -.03em">Javni rezultati uživo</h3>
+<p style="margin: 0; color: #2A2A30">Rezultati po biračkim mestima u realnom vremenu, sa jasnom oznakom da nisu zvanični. Jedan motor za parlamentarne, lokalne i predsedničke izbore.</p>
+</article>
+</div>
+</section>
+
+<section aria-label="Arhitektura" style="padding: 56px 0; border-top: 1px solid rgba(11,11,15,.14)">
+<p class="mono" style="margin: 0 0 14px; color: #5A5A60">[03] Tok podataka</p>
+<h2 class="disp" style="margin: 0 0 28px; font-size: 32px">Arhitektura</h2>
+<div style="display: flex; flex-direction: column; align-items: stretch; gap: 6px">
+<div class="box"><b>Aplikacija za kontrolore</b><br><span style="color: #5A5A60">jedno biračko mesto po nalogu</span></div>
+<span class="mono" aria-hidden="true" style="text-align: center; color: #5A5A60">↓ unos</span>
+<div class="box"><b>Laravel API</b><br><span style="color: #5A5A60">autorizacija, opseg biračkog mesta · Filament admin</span></div>
+<span class="mono" aria-hidden="true" style="text-align: center; color: #5A5A60">↓</span>
+<div class="box"><b>Provera</b><br><span style="color: #5A5A60">izbori-queue worker</span></div>
+<span class="mono" aria-hidden="true" style="text-align: center; color: #5A5A60">↓ provereno</span>
+<div class="box"><b>PostgreSQL</b><br><span style="color: #5A5A60">biračka mesta, liste, zapisnici</span></div>
+<span class="mono" aria-hidden="true" style="text-align: center; color: #D85A30">↓ čitanje</span>
+<div class="box" style="border-color: #D85A30"><b>Javni rezultati</b><br><span style="color: #5A5A60">React 19, uživo, iza Cloudflare-a</span></div>
+<p class="mono" style="margin: 14px 0 0; font-size: 10px; color: #5A5A60; line-height: 1.7">Deploy: GitHub Actions, svaki push na main ide automatski na server.</p>
+</div>
+</section>
+
+<section aria-label="Rezultat" style="padding: 56px 0; border-top: 1px solid #0B0B0F; display: flex; flex-direction: column; gap: 28px">
+<p class="mono" style="margin: 0; color: #5A5A60">[04] Rezultat</p>
+<div><div class="disp" style="font-size: 60px">[X]</div><div class="mono" style="margin-top: 8px; color: #5A5A60">Pokrivenih biračkih mesta</div></div>
+<div><div class="disp" style="font-size: 60px">[X]</div><div class="mono" style="margin-top: 8px; color: #5A5A60">Uključenih kontrolora</div></div>
+<div><div class="disp" style="font-size: 60px">[X]</div><div class="mono" style="margin-top: 8px; color: #5A5A60">Proverenih zapisnika</div></div>
+</section>
+
+<a href="Home-mobile.dc.html" style="display: block; padding: 56px 0 64px; border-top: 1px solid rgba(11,11,15,.14); color: #0B0B0F; text-decoration: none">
+<span class="mono" style="display: block; color: #5A5A60; margin-bottom: 20px">Sledeći projekat · [03/06]</span>
+<span class="disp" style="display: block; font-size: 34px">NADLEŽAN.RS <span style="color: #D85A30">→</span></span>
+</a>
+
+<footer class="mono" style="display: flex; flex-wrap: wrap; gap: 10px 20px; padding: 24px 0 32px; border-top: 1px solid rgba(11,11,15,.14); font-size: 10px; color: #5A5A60">
+<span style="color: #0B0B0F; font-weight: 500; letter-spacing: .14em">MVP PROJECT</span><span>© 2026</span><span>Niš, Srbija</span><span>EN | <b style="color: #0B0B0F; font-weight: 500">SR</b></span>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":4400}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

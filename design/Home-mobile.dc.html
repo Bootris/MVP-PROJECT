@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="sr-Latn">
+<head>
+<meta charset="utf-8">
+<title>Početna, mobilni, SR</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;500;600&amp;family=Geist:wght@400;500;600&amp;family=Geist+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F4F3EF}
+a{color:#B2441F}a:hover{color:#0B0B0F}
+.mono{font-family:'Geist Mono',ui-monospace,monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;font-variant-numeric:tabular-nums}
+.disp{font-family:Unbounded,sans-serif;letter-spacing:-.045em;line-height:1;font-weight:500}
+.mask{display:block;overflow:hidden;padding-bottom:.06em}
+.mask>span{display:block;animation:rise 1s cubic-bezier(.16,1,.3,1) both}
+@keyframes rise{from{transform:translateY(105%)}}
+@keyframes pulse{50%{opacity:.3}}
+.dot{animation:pulse 2s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){.mask>span,.dot{animation:none}}
+</style>
+</helmet>
+<div style="width: 390px; box-sizing: border-box; background: #F4F3EF; color: #0B0B0F; font-family: Geist, Inter, sans-serif; font-size: 16px; line-height: 1.55; overflow: hidden; position: relative">
+<div aria-hidden="true" style="position: absolute; inset: 0; padding: 0 24px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); column-gap: 16px; pointer-events: none">
+<i style="border-left: 1px solid rgba(11,11,15,.05); border-right: 1px solid rgba(11,11,15,.05)"></i><i style="border-left: 1px solid rgba(11,11,15,.05); border-right: 1px solid rgba(11,11,15,.05)"></i><i style="border-left: 1px solid rgba(11,11,15,.05); border-right: 1px solid rgba(11,11,15,.05)"></i><i style="border-left: 1px solid rgba(11,11,15,.05); border-right: 1px solid rgba(11,11,15,.05)"></i>
+</div>
+<div style="position: relative; padding: 0 24px">
+
+<header style="display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 18px 0; border-bottom: 1px solid rgba(11,11,15,.14)">
+<span style="display: flex; align-items: center; gap: 8px">
+<svg width="18" height="18" viewBox="0 0 16 16" aria-hidden="true"><path d="M1 4V1h3" fill="none" stroke="currentColor" stroke-width="1"></path><rect x="3" y="10" width="2.6" height="4" fill="currentColor"></rect><rect x="7" y="7" width="2.6" height="7" fill="currentColor"></rect><rect x="11" y="3.5" width="2.6" height="10.5" fill="currentColor"></rect></svg>
+<span class="mono" style="font-size: 12px; font-weight: 500; letter-spacing: .14em">MVP PROJECT</span>
+</span>
+<span style="display: flex; align-items: center; gap: 14px">
+<span class="mono" style="color: #5A5A60"><a href="Main.dc.html" style="color: #5A5A60; text-decoration: none">EN</a> | <b style="color: #0B0B0F; font-weight: 500">SR</b></span>
+<button type="button" aria-label="Meni" style="width: 44px; height: 44px; border: 1px solid rgba(11,11,15,.2); border-radius: 50%; background: transparent; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 5px; cursor: pointer"><i style="width: 16px; height: 1.5px; background: #0B0B0F"></i><i style="width: 16px; height: 1.5px; background: #0B0B0F"></i></button>
+</span>
+</header>
+<div class="mono" style="display: flex; justify-content: space-between; padding: 10px 0; color: #5A5A60; font-size: 10px"><span>SYS.STATUS: <b style="color: #0B0B0F; font-weight: 500">LIVE</b></span><span>43.32°N 21.90°E</span><span>{{clock}}</span></div>
+
+<section style="padding: 40px 0 64px">
+<p class="mono" style="margin: 0 0 28px; color: #5A5A60">[00] Forward deployed engineer / Niš, RS</p>
+<h1 class="disp" style="margin: 0; font-size: 40px">
+<span class="mask"><span>Pretvaram</span></span>
+<span class="mask"><span style="animation-delay: .06s">stvarne,</span></span>
+<span class="mask"><span style="animation-delay: .12s">haotične</span></span>
+<span class="mask"><span style="animation-delay: .18s">probleme u</span></span>
+<span class="mask"><span style="animation-delay: .24s">proizvode</span></span>
+<span class="mask"><span style="animation-delay: .3s">koji <em style="font-style: normal; box-shadow: inset 0 -.12em 0 #F58B66">rade.</em></span></span>
+</h1>
+<p style="margin: 28px 0 0; font-size: 17px; color: #2A2A30">Od prvog razgovora sa klijentom do produkcije, admin panela i sledeće iteracije: ceo proizvod, jedna osoba.</p>
+<span style="display: inline-flex; align-items: center; gap: 10px; margin-top: 24px; padding: 8px 14px; border: 1px solid rgba(11,11,15,.18); border-radius: 999px; font-size: 14px"><i class="dot" style="width: 8px; height: 8px; border-radius: 50%; background: #D85A30"></i>Dostupan za nove projekte</span>
+<div style="display: flex; flex-direction: column; gap: 10px; margin-top: 28px">
+<a href="#kontakt" style="display: flex; align-items: center; justify-content: center; min-height: 52px; border-radius: 999px; background: #D85A30; color: #0B0B0F; text-decoration: none; font-weight: 500">Pokrenimo projekat →</a>
+<a href="#radovi" style="display: flex; align-items: center; justify-content: center; min-height: 52px; border-radius: 999px; border: 1px solid #0B0B0F; color: #0B0B0F; text-decoration: none">Pogledaj radove ↓</a>
+</div>
+<div style="position: relative; margin-top: 48px; padding: 0 24px 24px 0">
+<div style="background: #0B0B0F; border-radius: 12px 12px 4px 4px; padding: 8px 8px 14px; box-shadow: 0 30px 60px -30px rgba(11,11,15,.45)">
+<div data-picture-slot="contain" style="width: 100%; aspect-ratio: 16 / 10; background: #E4E2DC; border-radius: 3px; display: flex; align-items: center; justify-content: center; font: 10px 'Geist Mono', monospace; color: #5A5A60">MVP SRBIJE · ekran</div>
+</div>
+<div style="height: 10px; margin: 0 -6%; background: #CFCDC7; border-radius: 0 0 10px 10px"></div>
+<div style="position: absolute; right: 0; bottom: 0; width: 26%; background: #0B0B0F; border-radius: 18px; padding: 5px">
+<div data-picture-slot="contain" style="width: 100%; aspect-ratio: 9 / 19.5; background: #E4E2DC; border-radius: 14px"></div>
+</div>
+</div>
+<p class="mono" style="margin: 14px 0 0; font-size: 10px; color: #5A5A60">FIG.00 · poster slika na slabijim telefonima</p>
+</section>
+
+<section aria-label="Radio sam sa" style="padding: 24px 0; border-top: 1px solid rgba(11,11,15,.14); border-bottom: 1px solid rgba(11,11,15,.14); display: flex; flex-direction: column; gap: 18px">
+<span class="mono" style="color: #5A5A60">[01] Radio sam sa</span>
+<div data-picture-slot="contain" style="width: 112px; height: 34px; background: rgba(11,11,15,.05); display: flex; align-items: center; justify-content: center; font: 10px 'Geist Mono', monospace; color: #5A5A60; filter: grayscale(1)">Zepter logo</div>
+<div class="mono" style="display: flex; flex-wrap: wrap; gap: 10px 22px; color: #4A4A50; font-size: 11px; letter-spacing: .1em"><span>MVP SRBIJE</span><span>IZBORI SRBIJA</span><span>NADLEŽAN.RS</span><span>FINANSIRANJE PROJEKATA</span><span>WIBBLY WOBBLY</span><span>SITE-CORE</span></div>
+</section>
+
+<section id="radovi" style="padding: 72px 0 40px">
+<p class="mono" style="margin: 0 0 14px; color: #5A5A60">[02] Izdvojeni radovi</p>
+<h2 class="disp" style="margin: 0 0 36px; font-size: 36px">Izdvojeni radovi</h2>
+<sc-for list="{{projects}}" as="p" hint-placeholder-count="6">
+<article style="padding: 28px 0; border-top: 1px solid #0B0B0F; display: flex; flex-direction: column; gap: 14px">
+<div class="mono" style="display: flex; justify-content: space-between"><span style="color: #B2441F">[{{p.n}}/06]</span><span style="color: #5A5A60">{{p.status}}</span></div>
+<div style="background: #0B0B0F; border-radius: 10px 10px 3px 3px; padding: 6px 6px 10px"><div style="width: 100%; aspect-ratio: 16 / 10; background: #E4E2DC; border-radius: 2px; display: flex; align-items: center; justify-content: center; font: 10px 'Geist Mono', monospace; color: #5A5A60">{{p.name}}</div></div>
+<h3 class="disp" style="margin: 6px 0 0; font-size: 24px; letter-spacing: -.03em">{{p.name}}</h3>
+<p style="margin: 0; color: #2A2A30">{{p.pitch}}</p>
+<p class="mono" style="margin: 0; font-size: 10px; color: #5A5A60; line-height: 1.7">{{p.tags}}</p>
+<a href="Case-study-mobile.dc.html" style="font-weight: 500; text-underline-offset: 5px; min-height: 44px; display: flex; align-items: center">Studija slučaja →</a>
+</article>
+</sc-for>
+</section>
+
+<section aria-label="Društveni projekti" style="padding: 56px 0 72px">
+<p class="mono" style="margin: 0 0 14px; color: #5A5A60">[03] Izgrađeno na site-core</p>
+<h2 class="disp" style="margin: 0 0 28px; font-size: 36px">Društveni projekti</h2>
+<div style="display: flex; gap: 14px; margin-right: -24px; overflow: hidden">
+<article style="flex: 0 0 290px; background: #FBFAF7; border: 1px solid rgba(11,11,15,.12); border-radius: 6px; padding: 22px; display: flex; flex-direction: column; gap: 14px">
+<div data-picture-slot="contain" style="width: 100%; height: 110px; background: #ECEAE4; display: flex; align-items: center; justify-content: center; font: 10px 'Geist Mono', monospace; color: #5A5A60">Nova Generacija logo</div>
+<h3 class="disp" style="margin: 0; font-size: 22px; letter-spacing: -.03em">Nova Generacija</h3>
+<p style="margin: 0; font-size: 15px; color: #2A2A30">Dvojezični sajt omladinskog udruženja: blog, kampanje, peticije i članstvo.</p>
+</article>
+<article style="flex: 0 0 290px; background: #FBFAF7; border: 1px solid rgba(11,11,15,.12); border-radius: 6px; padding: 22px; display: flex; flex-direction: column; gap: 14px">
+<div data-picture-slot="contain" style="width: 100%; height: 110px; background: #ECEAE4; display: flex; align-items: center; justify-content: center; font: 10px 'Geist Mono', monospace; color: #5A5A60">FK Železničar Niš logo</div>
+<h3 class="disp" style="margin: 0; font-size: 22px; letter-spacing: -.03em">FK Železničar Niš</h3>
+<p style="margin: 0; font-size: 15px; color: #2A2A30">Sajt fudbalskog kluba usmeren na upis u omladinsku školu fudbala.</p>
+</article>
+<article style="flex: 0 0 260px; border: 1px solid #0B0B0F; border-radius: 6px; padding: 22px; display: flex; flex-direction: column; justify-content: space-between; gap: 14px">
+<div class="mono" style="color: #5A5A60">[C] Opština Medijana</div>
+<h3 class="disp" style="margin: 0; font-size: 30px">Tereni<br>Medijane</h3>
+<p style="margin: 0; font-size: 15px; color: #2A2A30">Javna mapa i QR prijava oštećenih sportskih terena u opštini.</p>
+</article>
+</div>
+<div class="mono" style="display: flex; align-items: center; gap: 12px; margin-top: 20px; color: #5A5A60"><span>01 / 03</span><span style="flex: 1; height: 1px; background: rgba(11,11,15,.15)"><i style="display: block; width: 33%; height: 1px; background: #0B0B0F"></i></span><span>prevuci →</span></div>
+</section>
+
+<section aria-label="Šta radim" style="padding: 64px 0; border-top: 1px solid rgba(11,11,15,.14)">
+<p class="mono" style="margin: 0 0 14px; color: #5A5A60">[04] Šta radim</p>
+<h2 class="disp" style="margin: 0 0 32px; font-size: 32px">Jedna osoba, ceo proizvod.</h2>
+<div style="display: flex; flex-direction: column; gap: 12px">
+<article style="background: #FBFAF7; border: 1px solid rgba(11,11,15,.12); border-radius: 6px; padding: 24px"><span class="mono" style="color: #B2441F">01</span><h3 class="disp" style="margin: 18px 0 10px; font-size: 20px; letter-spacing: -.03em">Forward Deployed Engineering</h3><p style="margin: 0; color: #2A2A30">Radim uz klijenta, nalazim pravi problem i brzo isporučujem radnu verziju.</p></article>
+<article style="background: #FBFAF7; border: 1px solid rgba(11,11,15,.12); border-radius: 6px; padding: 24px"><span class="mono" style="color: #B2441F">02</span><h3 class="disp" style="margin: 18px 0 10px; font-size: 20px; letter-spacing: -.03em">Proizvodi i platforme</h3><p style="margin: 0; color: #2A2A30">Platforme za više klijenata, admin paneli, uloge i urednički tokovi rada.</p></article>
+<article style="background: #FBFAF7; border: 1px solid rgba(11,11,15,.12); border-radius: 6px; padding: 24px"><span class="mono" style="color: #B2441F">03</span><h3 class="disp" style="margin: 18px 0 10px; font-size: 20px; letter-spacing: -.03em">Podaci i AI</h3><p style="margin: 0; color: #2A2A30">Crawleri, podaci u realnom vremenu i AI klasifikacija sa jasnim pravilima. AI nikad ne izmišlja činjenice.</p></article>
+<article style="background: #FBFAF7; border: 1px solid rgba(11,11,15,.12); border-radius: 6px; padding: 24px"><span class="mono" style="color: #B2441F">04</span><h3 class="disp" style="margin: 18px 0 10px; font-size: 20px; letter-spacing: -.03em">Isporuka i održavanje</h3><p style="margin: 0; color: #2A2A30">CI/CD, Docker, deploy bez prekida rada, backup i monitoring.</p></article>
+</div>
+</section>
+
+<section aria-label="Proces" style="padding: 64px 0">
+<p class="mono" style="margin: 0 0 32px; color: #5A5A60">[05] Proces</p>
+<div style="position: relative; display: flex; flex-direction: column; gap: 28px; padding-left: 36px">
+<div aria-hidden="true" style="position: absolute; left: 7px; top: 6px; bottom: 6px; width: 1px; background: #0B0B0F"></div>
+<div style="position: relative"><i style="position: absolute; left: -36px; top: 4px; width: 15px; height: 15px; border-radius: 50%; background: #0B0B0F"></i><span class="mono">01</span><div class="disp" style="font-size: 22px; letter-spacing: -.03em; margin-top: 6px">Otkrivanje</div></div>
+<div style="position: relative"><i style="position: absolute; left: -36px; top: 4px; width: 15px; height: 15px; border-radius: 50%; background: #D85A30"></i><span class="mono">02</span><div class="disp" style="font-size: 22px; letter-spacing: -.03em; margin-top: 6px">Prototip (MVP)</div></div>
+<div style="position: relative"><i style="position: absolute; left: -36px; top: 4px; width: 15px; height: 15px; border-radius: 50%; background: #0B0B0F"></i><span class="mono">03</span><div class="disp" style="font-size: 22px; letter-spacing: -.03em; margin-top: 6px">Deploy</div></div>
+<div style="position: relative"><i style="position: absolute; left: -36px; top: 4px; width: 15px; height: 15px; border-radius: 50%; background: #0B0B0F"></i><span class="mono">04</span><div class="disp" style="font-size: 22px; letter-spacing: -.03em; margin-top: 6px">Iteracija</div></div>
+</div>
+<p class="disp" style="margin: 56px 0 0; font-size: 30px">Minimalno održivo, maksimalno stvarno.</p>
+</section>
+
+<section aria-label="Brojke" style="padding: 48px 0; border-top: 1px solid rgba(11,11,15,.14); border-bottom: 1px solid rgba(11,11,15,.14); display: flex; flex-direction: column; gap: 32px">
+<div><div class="disp" style="font-size: 64px">[X]</div><div class="mono" style="margin-top: 8px; color: #5A5A60">Proizvoda u produkciji</div></div>
+<div><div class="disp" style="font-size: 64px">[X]</div><div class="mono" style="margin-top: 8px; color: #5A5A60">Godina isporuke</div></div>
+<div><div class="disp" style="font-size: 64px">[X]</div><div class="mono" style="margin-top: 8px; color: #5A5A60">Korisnika / glasova / konkursa</div></div>
+</section>
+
+<section aria-label="Stack" class="mono" style="padding: 24px 0; display: flex; flex-wrap: wrap; gap: 8px 16px; font-size: 12px; color: #2A2A30">
+<span>Laravel</span><span>Go</span><span>Next.js</span><span>React</span><span>TypeScript</span><span>PostgreSQL</span><span>SQLite</span><span>Python</span><span>Docker</span><span>Filament</span><span>Tailwind</span><span>Claude API</span>
+</section>
+
+<section aria-label="O meni" style="padding: 64px 0; border-top: 1px solid rgba(11,11,15,.14)">
+<p class="mono" style="margin: 0 0 24px; color: #5A5A60">[06] O meni</p>
+<div style="padding: 10px; background: linear-gradient(#0B0B0F,#0B0B0F) 0 0/12px 1px no-repeat,linear-gradient(#0B0B0F,#0B0B0F) 0 0/1px 12px no-repeat,linear-gradient(#0B0B0F,#0B0B0F) 100% 100%/12px 1px no-repeat,linear-gradient(#0B0B0F,#0B0B0F) 100% 100%/1px 12px no-repeat">
+<div data-picture-slot style="width: 100%; aspect-ratio: 4 / 5; background: #E4E2DC; display: flex; align-items: center; justify-content: center; font: 11px 'Geist Mono', monospace; color: #5A5A60">Portret</div>
+</div>
+<h2 class="disp" style="margin: 32px 0 18px; font-size: 32px">Boris Bončić</h2>
+<p style="margin: 0 0 14px; font-size: 18px">Inženjer iz Niša koji pravi tehnologiju za zajednice, ali i za firme: građanske platforme, izbore, konkurse, lokalne klubove i udruženja.</p>
+<p style="margin: 0; color: #5A5A60">Sve nezavisno izlazi pod mojim studijskim imenom MVP Project.</p>
+</section>
+
+<section id="kontakt" style="padding: 72px 0 56px; border-top: 1px solid #0B0B0F">
+<p class="mono" style="margin: 0 0 24px; color: #5A5A60">[07] Kontakt</p>
+<h2 class="disp" style="margin: 0 0 40px; font-size: 40px">Imaš problem vredan rešavanja?</h2>
+<div style="display: flex; flex-direction: column; gap: 12px; font-size: 18px; margin-bottom: 40px">
+<a href="mailto:[EMAIL]" style="text-underline-offset: 5px">[EMAIL]</a><a href="#" style="text-underline-offset: 5px">LinkedIn ↗</a><a href="#" style="text-underline-offset: 5px">GitHub ↗</a>
+</div>
+<form style="display: flex; flex-direction: column; gap: 22px">
+<label style="display: flex; flex-direction: column; gap: 6px"><span class="mono" style="color: #5A5A60">Ime</span><input type="text" style="border: 0; border-bottom: 1px solid #0B0B0F; background: transparent; font: inherit; font-size: 18px; padding: 8px 0"></label>
+<label style="display: flex; flex-direction: column; gap: 6px"><span class="mono" style="color: #5A5A60">Email</span><input type="email" style="border: 0; border-bottom: 1px solid #0B0B0F; background: transparent; font: inherit; font-size: 18px; padding: 8px 0"></label>
+<label style="display: flex; flex-direction: column; gap: 6px"><span class="mono" style="color: #5A5A60">Kratka poruka</span><textarea rows="3" style="border: 0; border-bottom: 1px solid #0B0B0F; background: transparent; font: inherit; font-size: 18px; padding: 8px 0; resize: none"></textarea></label>
+<button type="button" style="min-height: 52px; border: 0; border-radius: 999px; background: #D85A30; color: #0B0B0F; font: inherit; font-weight: 500">Pošalji poruku →</button>
+</form>
+</section>
+
+<footer class="mono" style="display: flex; flex-wrap: wrap; gap: 10px 20px; padding: 24px 0 32px; border-top: 1px solid rgba(11,11,15,.14); font-size: 10px; color: #5A5A60">
+<span style="color: #0B0B0F; font-weight: 500; letter-spacing: .14em">MVP PROJECT</span><span>© 2026</span><span>Niš, Srbija</span><span>EN | <b style="color: #0B0B0F; font-weight: 500">SR</b></span><span>{{clock}} CET</span>
+</footer>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":10500}}'>
+class Component extends DCLogic {
+  componentDidMount() { this.t = setInterval(() => this.forceUpdate(), 1000); }
+  componentWillUnmount() { clearInterval(this.t); }
+  renderVals() {
+    let clock = '00:20:00';
+    try { clock = new Date().toLocaleTimeString('en-GB', { timeZone: 'Europe/Belgrade', hour12: false }); } catch (e) {}
+    return {
+      clock: clock,
+      projects: [
+        { n: '01', status: 'app.mvpsrbije.com', name: 'MVP SRBIJE', pitch: 'Projekti zajednice, volonteri i donatori na jednom mestu: poeni, rang liste i QR prijava.', tags: 'Next.js · Laravel API · Gamifikacija · Bayes rang lista · i18n' },
+        { n: '02', status: 'Pilot · Niš', name: 'IZBORI SRBIJA', pitch: 'Rezultati izbora uživo, biračko mesto po biračko mesto, uz proveru.', tags: 'Real-time podaci · Provera · React 19 · PostgreSQL · Laravel' },
+        { n: '03', status: '[STATUS]', name: 'NADLEŽAN.RS', pitch: 'AI i pravila iz propisa odgovaraju na pitanje koje svako postavlja: ko je nadležan?', tags: 'AI klasifikacija (Claude) · Geo · Rule engine · React · Inertia' },
+        { n: '04', status: '[STATUS]', name: 'FINANSIRANJE PROJEKATA', pitch: 'Crawleri svake noći skupljaju konkurse; korisnici pretražuju, čuvaju i dobijaju obaveštenja.', tags: 'Python crawleri · Next.js 16 · Laravel 12 · Docker CI/CD' },
+        { n: '05', status: '[STATUS]', name: 'WIBBLY WOBBLY', pitch: 'Napravi svoj dizajn majice, duksa ili šolje u browseru i poruči u par klikova.', tags: 'E-commerce · Product builder · Checkout · Bagisto' },
+        { n: '06', status: '[STATUS]', name: 'SITE-CORE', pitch: 'Moj white-label motor za sajtove: novi klijent od dogovora do lansiranja za nekoliko dana.', tags: 'Platforma · Više klijenata · Filament admin · Uloge' }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>
