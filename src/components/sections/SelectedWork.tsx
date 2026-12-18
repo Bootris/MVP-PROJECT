@@ -10,6 +10,7 @@ import { useI18n } from "@/i18n/I18nProvider";
 import { gsap, useGSAP } from "@/lib/gsap";
 import { MQ, motion } from "@/lib/motion";
 import { useMediaQuery } from "@/lib/useMediaQuery";
+import { useShown } from "@/lib/useShown";
 
 const count = projects.length;
 
@@ -36,6 +37,7 @@ export function SelectedWork() {
   const root = useRef<HTMLElement>(null);
   const [active, setActive] = useState(0);
   const pinned = useMediaQuery(MQ.pin);
+  const shown = useShown();
 
   useGSAP(
     () => {
@@ -132,6 +134,7 @@ export function SelectedWork() {
                   project={p}
                   state={i === active ? "active" : i < active ? "before" : "after"}
                   pinned={pinned}
+                  shown={shown}
                 />
               ))}
             </div>
@@ -140,7 +143,7 @@ export function SelectedWork() {
           {/* The shared stage device: one laptop, one screen per project */}
           <div className="hidden pin:block">
             <ViewTransition
-              name={pinned ? `device-${current.slug}` : undefined}
+              name={shown && pinned ? `device-${current.slug}` : undefined}
               share="device-morph"
               default="none"
             >
@@ -203,11 +206,14 @@ function WorkPanel({
   project: p,
   state,
   pinned,
+  shown,
 }: {
   project: Project;
   state: "before" | "active" | "after";
   /** In the pinned stage the panels overlap and only the active one is reachable. */
   pinned: boolean;
+  /** False while the page is hidden in an <Activity>: see useShown. */
+  shown: boolean;
 }) {
   const { t, pick, href } = useI18n();
   const status = p.status ? pick(p.status) : t.work.statusPlaceholder;
@@ -229,7 +235,7 @@ function WorkPanel({
 
       <div className="lg:col-start-2 lg:row-span-7 lg:row-start-1 lg:self-center pin:hidden">
         <ViewTransition
-          name={pinned ? undefined : `device-${p.slug}`}
+          name={shown && !pinned ? `device-${p.slug}` : undefined}
           share="device-morph"
           default="none"
         >

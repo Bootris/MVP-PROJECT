@@ -15,25 +15,39 @@ export function Numbers() {
       className="flex flex-col gap-8 border-y border-line py-12 lg:grid lg:grid-cols-3 lg:gap-6 lg:py-20"
     >
       {site.stats.map((stat, i) => (
-        <Stat key={i} value={stat.value} suffix={stat.suffix} label={pick(stat.label)} />
+        <Stat
+          key={i}
+          value={stat.value}
+          display={stat.display ? pick(stat.display) : undefined}
+          suffix={stat.suffix}
+          label={pick(stat.label)}
+        />
       ))}
     </section>
   );
 }
 
+/**
+ * `value` counts up once in view. `display` is shown as written instead,
+ * for figures that are not plain integers ("1,6M", "1st", "0%").
+ */
 export function Stat({
   value,
+  display,
   suffix,
   label,
 }: {
   value: number | null;
+  display?: string;
   suffix?: string;
   label: string;
 }) {
   return (
     <div data-reveal="up">
       <div className="disp text-[64px] tabular-nums lg:text-[96px]">
-        {value === null ? (
+        {display !== undefined ? (
+          display
+        ) : value === null ? (
           "[X]"
         ) : (
           <>

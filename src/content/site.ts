@@ -16,9 +16,8 @@ export const site = {
   linkedin: null as string | null, // full URL
   github: null as string | null, // full URL
 
-  // TODO: images, as paths under /public
+  // TODO: image, as a path under /public
   portrait: null as string | null, // 4:5, e.g. "/portrait.jpg"
-  zepterLogo: null as string | null, // official file only, e.g. "/logos/zepter.svg"
 
   coords: "43.32°N 21.90°E",
   timeZone: "Europe/Belgrade",
@@ -26,31 +25,31 @@ export const site = {
   year: 2026,
 
   /**
-   * The "Worked with" strip, after the Zepter logo: own projects only.
-   * A logo (path under /public) is shown in grayscale and turns to color on hover.
+   * Home page numbers. A `value` counts up once in view; `display` is
+   * shown as written. `value: null` without `display` shows [X].
+   * The employer is never named anywhere on the site.
    */
-  workedWith: [
-    { name: "MVP SRBIJE", logo: { src: "/logos/mvp-srbije.svg", width: 609, height: 700 } },
-    { name: "IZBORI SRBIJA", logo: { src: "/logos/izbori-srbija.svg", width: 44, height: 44 } },
-    { name: "NADLEŽAN.RS", logo: { src: "/logos/nadlezan-wordmark.svg", width: 420, height: 96 } },
-    {
-      name: "FINANSIRANJE PROJEKATA",
-      logo: { src: "/logos/finansiranje-projekata.svg", width: 512, height: 518 },
-    },
-    { name: "NOVA GENERACIJA", logo: { src: "/logos/nova-generacija.png", width: 323, height: 264 } },
-    { name: "FK ŽELEZNIČAR NIŠ", logo: { src: "/logos/fk-zeleznicar-nis.png", width: 180, height: 180 } },
-    { name: "SITE-CORE", logo: null },
-  ] as { name: string; logo: { src: string; width: number; height: number } | null }[],
-
-  /** Count-up numbers. `value: null` shows [X]; set a number and it counts up once in view. */
   stats: [
-    { value: null, label: { en: "Products in production", sr: "Proizvoda u produkciji" } },
-    { value: null, label: { en: "Years shipping", sr: "Godina isporuke" } },
+    {
+      // MVP Srbije, Izbori Srbija, Nadležan.rs, Finansiranje projekata,
+      // FK Železničar Niš, Tereni Medijane, Nova Generacija.
+      value: 7,
+      label: { en: "Products and client sites", sr: "Proizvoda i klijentskih sajtova" },
+    },
+    {
+      // izbori-rs: database/data/nis-2026-polling-stations.csv, 197 rows.
+      value: 197,
+      label: { en: "Polling stations in the pilot", sr: "Biračkih mesta u pilotu" },
+    },
     {
       value: null,
-      label: { en: "Users / votes / calls indexed", sr: "Korisnika / glasova / konkursa" },
+      display: { en: "1.6M", sr: "1,6M" },
+      label: {
+        en: "Lines of code on a production e-commerce platform",
+        sr: "Linija koda na produkcionoj e-commerce platformi",
+      },
     },
-  ] as { value: number | null; suffix?: string; label: L }[],
+  ] as { value: number | null; display?: L; suffix?: string; label: L }[],
 
   stack: [
     "Laravel",

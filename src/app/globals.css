@@ -394,26 +394,27 @@
 
 /* ------------------------------------------------------------------
    Scroll reveals · initial states. JS (components/motion/Reveals.tsx)
-   sets [data-revealed] and animates in. Only applied once the inline
-   script has marked <html data-js>, so no-JS visitors see everything.
+   sets [data-revealed] and animates in. Only applied when scripting is
+   enabled, so no-JS visitors (and browsers without the media feature)
+   see everything.
 ------------------------------------------------------------------- */
-@media (prefers-reduced-motion: no-preference) {
-  html[data-js] [data-reveal="up"]:not([data-revealed]) {
+@media (scripting: enabled) and (prefers-reduced-motion: no-preference) {
+  [data-reveal="up"]:not([data-revealed]) {
     opacity: 0;
   }
-  html[data-js] [data-reveal="lines"]:not([data-revealed]) .mask > span {
+  [data-reveal="lines"]:not([data-revealed]) .mask > span {
     transform: translateY(105%);
   }
-  html[data-js] [data-reveal="draw"]:not([data-revealed]) {
+  [data-reveal="draw"]:not([data-revealed]) {
     transform: scaleX(0);
   }
-  html[data-js] [data-reveal="type"]:not([data-revealed]) {
+  [data-reveal="type"]:not([data-revealed]) {
     clip-path: inset(0 100% 0 0);
   }
 }
-@media (prefers-reduced-motion: reduce) {
+@media (scripting: enabled) and (prefers-reduced-motion: reduce) {
   /* Every move becomes a 200 ms opacity fade */
-  html[data-js] [data-reveal]:not([data-revealed]) {
+  [data-reveal]:not([data-revealed]) {
     opacity: 0;
   }
 }

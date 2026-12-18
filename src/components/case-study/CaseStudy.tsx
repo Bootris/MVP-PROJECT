@@ -12,6 +12,7 @@ import { LiveDot } from "@/components/ui/LiveDot";
 import { SplitLines } from "@/components/ui/SplitLines";
 import { getNextProject, projectCount, type Project } from "@/content/projects";
 import { useI18n } from "@/i18n/I18nProvider";
+import { useShown } from "@/lib/useShown";
 import { Architecture } from "./Architecture";
 
 /**
@@ -24,6 +25,7 @@ export function CaseStudy({ project: p }: { project: Project }) {
   const { t, pick, href } = useI18n();
   const cs = p.caseStudy;
   const next = getNextProject(p.slug);
+  const shown = useShown();
   const status = p.status ? pick(p.status) : t.work.statusPlaceholder;
   const badge = cs.badge ? pick(cs.badge) : null;
   const badgeClass =
@@ -104,7 +106,7 @@ export function CaseStudy({ project: p }: { project: Project }) {
               </div>
             </div>
 
-            <ViewTransition name={`device-${p.slug}`} share="device-morph" default="none">
+            <ViewTransition name={shown ? `device-${p.slug}` : undefined} share="device-morph" default="none">
               <div className="xh-lg relative pr-5 pb-5 lg:p-3">
                 <Laptop variant="case" ratio="var(--case-ratio)" className="[--case-ratio:16/10] lg:[--case-ratio:16/9]">
                   <Screen
@@ -224,7 +226,13 @@ export function CaseStudy({ project: p }: { project: Project }) {
             <p className="mono mb-7 text-muted lg:mb-12">[04] {t.cs.outcome}</p>
             <div className="flex flex-col gap-7 lg:grid lg:grid-cols-3 lg:gap-6">
               {cs.outcome.map((o, i) => (
-                <Stat key={i} value={o.value} label={pick(o.label)} />
+                <Stat
+                  key={i}
+                  value={o.value}
+                  display={o.display ? pick(o.display) : undefined}
+                  suffix={o.suffix}
+                  label={pick(o.label)}
+                />
               ))}
             </div>
           </section>

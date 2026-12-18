@@ -135,6 +135,12 @@ export function CommunityRail() {
                 <span>{t.community.title}</span>
               </span>
             </h2>
+            <p
+              className="mt-4 max-w-[600px] text-ink-soft lg:mt-6 lg:text-[17px] pin:mt-[clamp(12px,2.5vh,24px)]"
+              data-reveal="up"
+            >
+              {t.community.platform}
+            </p>
           </div>
           <p className="mono hidden text-muted pin:block">{t.community.hint}</p>
         </div>

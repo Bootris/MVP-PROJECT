@@ -58,9 +58,6 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
       suppressHydrationWarning
     >
       <body>
-        {/* Marks the document before first paint so scroll-reveal start states
-            only apply when JavaScript is there to finish them. */}
-        <script dangerouslySetInnerHTML={{ __html: "document.documentElement.dataset.js=''" }} />
         <I18nProvider initialLocale={lang}>
           <SmoothScroll>
             {children}

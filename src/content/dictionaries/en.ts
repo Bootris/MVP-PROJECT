@@ -32,7 +32,10 @@ export const en = {
     screen: "MVP SRBIJE · screen",
     phone: "phone",
   },
-  worked: { label: "Worked with", zepter: "Zepter logo" },
+  worked: {
+    label: "Experience",
+    items: ["International e-commerce company", "Go microservices", "2 markets"],
+  },
   work: {
     title: "Selected work",
     label: "Selected work",
@@ -44,6 +47,8 @@ export const en = {
   community: {
     kicker: "Built on site-core",
     title: "Community projects",
+    platform:
+      "Site-core is my own platform: one Laravel backend and Filament admin with roles and ready modules, and every client gets its own frontend and look. FK Železničar Niš went from first commit to production in 3 days.",
     hint: "Scroll ↓ moves the rail →",
     swipe: "swipe →",
     logo: "logo",
@@ -81,7 +86,7 @@ export const en = {
     label: "About",
     portrait: "Portrait",
     lead: "An engineer from Niš who builds tech for communities as well as businesses: civic platforms, elections, grants, local clubs and associations.",
-    body: "Everything independent ships under my studio label, MVP Project.",
+    body: "As a backend developer I work for an international e-commerce company on a platform written in Go. Everything independent, my own products and client work, ships under my studio label, MVP Project. That keeps me close to the real problem: from the first call, through the first version, to production and maintenance.",
     base: "Base: Niš, RS",
   },
   contact: {

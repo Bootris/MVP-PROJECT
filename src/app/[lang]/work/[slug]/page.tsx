@@ -6,6 +6,15 @@ import { dictionaries } from "@/content/dictionaries";
 import { getProject, projects } from "@/content/projects";
 import { isLocale } from "@/i18n/config";
 
+/**
+ * The whole page is the project named in the URL, so there is no shared
+ * shell to prefetch across links; a Suspense fallback would only be an
+ * empty frame and break the device morph from the home page. Every case
+ * study is prerendered (generateStaticParams), so the navigation is
+ * still fast.
+ */
+export const instant = false;
+
 export function generateStaticParams() {
   return projects.map((p) => ({ slug: p.slug }));
 }

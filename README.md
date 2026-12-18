@@ -19,17 +19,18 @@ All copy and data live in `src/content`. Anything left as `null` renders as a vi
 |---|---|
 | Email, LinkedIn, GitHub | `src/content/site.ts`: `email`, `linkedin`, `github` |
 | Portrait (4:5) | put the file in `public/`, set `portrait` in `site.ts` |
-| Zepter logo (official file only) | put it in `public/logos/`, set `zepterLogo` in `site.ts` |
-| The three numbers on the home page | `stats[].value` in `site.ts` (a number counts up once in view) |
+| The three numbers on the home page | `stats` in `site.ts`: `value` counts up once in view, `display` is shown as written |
 | Project screenshots | put files in `public/screens/`, set `screen.src`, `phone.src` and `caseStudy.hero.src` in `src/content/projects.ts` |
 | Project status next to the live dot | `status` in `projects.ts` |
-| Case study copy | `caseStudy` in `projects.ts`: `problem`, `features`, `architecture`, `outcome` |
+| Case study copy | `caseStudy` in `projects.ts`: `problem`, `features`, `architecture`, `outcome` (same `value` / `display` rule) |
 | Community cards | `src/content/community.ts` |
 | Interface strings | `src/content/dictionaries/en.ts` and `sr.ts` |
 
 Laptop screens are 16:10, the phone is roughly 9:19, feature shots are 4:3.
 
-A case study with `draft: true` is marked `noindex` and left out of the sitemap. Only IZBORI SRBIJA is written out. When you finish another one, set `draft: false`.
+A case study with `draft: true` is marked `noindex` and left out of the sitemap. All four are written out; every fact in them was checked against the project's repository. The employer is described but never named, anywhere on the site.
+
+Site-core is not a selected-work project (it is a headless backend with no frontend to show). It appears in the community section, which lists the client sites built on it.
 
 The contact form opens the visitor's mail app with the message filled in. It needs `email` in `site.ts`; until then it says so instead of sending.
 

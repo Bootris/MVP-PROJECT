@@ -34,7 +34,10 @@ export const sr: Dictionary = {
     screen: "MVP SRBIJE · ekran",
     phone: "telefon",
   },
-  worked: { label: "Radio sam sa", zepter: "Zepter logo" },
+  worked: {
+    label: "Iskustvo",
+    items: ["Internacionalna e-commerce kompanija", "Go mikroservisi", "2 tržišta"],
+  },
   work: {
     title: "Izdvojeni radovi",
     label: "Izdvojeni radovi",
@@ -46,6 +49,8 @@ export const sr: Dictionary = {
   community: {
     kicker: "Izgrađeno na site-core",
     title: "Društveni projekti",
+    platform:
+      "Site-core je moja platforma: jedan Laravel backend i Filament admin sa ulogama i gotovim modulima, a svaki klijent dobija svoj frontend i svoj izgled. FK Železničar Niš je od prvog commita do produkcije stigao za 3 dana.",
     hint: "Skrol ↓ pomera traku →",
     swipe: "prevuci →",
     logo: "logo",
@@ -83,7 +88,7 @@ export const sr: Dictionary = {
     label: "O meni",
     portrait: "Portret",
     lead: "Inženjer iz Niša koji pravi tehnologiju za zajednice, ali i za firme: građanske platforme, izbore, konkurse, lokalne klubove i udruženja.",
-    body: "Sve nezavisno izlazi pod mojim studijskim imenom MVP Project.",
+    body: "Kao backend developer radim za internacionalnu e-commerce kompaniju na platformi pisanoj u Go-u. Sve nezavisno, sopstveni proizvodi i rad za klijente, izlazi pod mojim studijskim imenom MVP Project. Tako sam uvek blizu stvarnog problema: od prvog razgovora, preko prve verzije, do produkcije i održavanja.",
     base: "Baza: Niš, RS",
   },
   contact: {
